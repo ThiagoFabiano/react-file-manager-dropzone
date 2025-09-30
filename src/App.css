@@ -1,0 +1,89 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+/* Estilos para o dropzone */
+.dropzone {
+  border: 2px dashed #ccc;
+  border-radius: 10px;
+  padding: 40px;
+  text-align: center;
+  cursor: pointer;
+  background-color: #fafafa;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+  width: 100%;
+  max-width: 600px;
+}
+
+.dropzone:hover {
+  border-color: #646cff;
+  background-color: #f8f9ff;
+}
+
+.dropzone.active {
+  border-color: #646cff;
+  background-color: #f0f8ff;
+}
+
+.dropzone p {
+  margin: 0;
+  color: #555;
+}
+
+.dropzone .hint {
+  font-size: 14px;
+  color: #666;
+  margin-top: 10px;
+}
+
+/* Estilização do File Manager */
+.file-manager-container {
+  width: 100%;
+  max-width: 800px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Forçar cor preta no FileManager */
+.file-manager-container,
+.file-manager-container * {
+  color: #111 !important;
+}
+}
+
+/* Container principal */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  min-height: 100vh;
+  gap: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.app-title {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .app-container {
+    padding: 10px;
+  }
+  
+  .dropzone {
+    padding: 20px;
+    max-width: 100%;
+  }
+  
+  .file-manager-container {
+    max-width: 100%;
+  }
+}
